@@ -1,5 +1,5 @@
 /* 情報Ⅰ 期末対策：オフライン用（ページを更新したら VERSION の数字を上げると、すぐ新しい版に入れ替わります） */
-const VERSION = 'joho1-v2';
+const VERSION = 'joho1-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable.png'];
 const EXTRA = ['https://unpkg.com/qrcode-generator@1.4.4/qrcode.js'];
 
